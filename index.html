@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>COSMON</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  margin: 0;
+  background: #050b1e;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+#planet {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #6cf, #036);
+  margin: 40px auto;
+}
+button {
+  padding: 14px 24px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  background: #ffd700;
+}
+</style>
+</head>
+<body>
+
+<h1>COSMON</h1>
+<p>Клики: <span id="count">0</span></p>
+
+<div id="planet"></div>
+
+<button onclick="tap()">Тап</button>
+
+<script>
+let clicks = 0;
+function tap() {
+  clicks++;
+  document.getElementById("count").innerText = clicks;
+}
+</script>
+
+</body>
+</html>
